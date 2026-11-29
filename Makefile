@@ -7,7 +7,8 @@ run:
 	npm run dev
 
 docker-build:
-	docker build -t roboshop-frontend .
+	docker build -t kaldevops14.azurecr.io/roboshop-frontend .
+	docker push kaldevops14.azurecr.io/roboshop-frontend
 
 clean:
 	rm -rf node_modules .next
