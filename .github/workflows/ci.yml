@@ -15,11 +15,11 @@ jobs:
   #     - uses: actions/checkout@v7
   #     - run: make docker-build
 
-  # test:
-  #   needs: build
-  #   runs-on: self-hosted
-  #   steps:
-  #     - run: echo "🎉 The job was automatically triggered by a ${{ github.event_name }} event."
+  test:
+    needs: build
+    runs-on: self-hosted
+    steps:
+      - run: echo "🎉 The job was automatically triggered by a ${{ github.event_name }} event."
 
   # publish:
   #   needs: test
