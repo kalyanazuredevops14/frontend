@@ -16,7 +16,7 @@ jobs:
   #     - run: make docker-build
 
   test:
-    needs: build
+    needs: lint
     runs-on: self-hosted
     steps:
       - run: echo "🎉 The job was automatically triggered by a ${{ github.event_name }} event."
@@ -28,6 +28,7 @@ jobs:
   #     - uses: actions/checkout@v7
   #     - run: make docker-push
   ci:
+    needs: test
     #needs: [integration-test, sast, test]
     uses: kalyanazuredevops14/github-actions/.github/workflows/ci.yml@main
     with:
